@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>像素英語冒險</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="collection-btn" onclick="openCollectionModal()">
+        <div class="pixel-book-icon"></div>
+    </div>
+
+    <div class="nav-trigger">
+        <nav class="pixel-nav">
+            <ul>
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#letters">認識字母</a></li>
+                <li><a href="#vocab">英文單字</a></li>
+                <li><a href="#quiz">小測驗</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <section id="home" class="section">
+        <div class="content">
+            <h1 class="pixel-text animate-bounce">WELCOME TO<br>ENGLISH WORLD</h1>
+            <p>準備好開始你的魔法冒險了嗎？</p>
+            <a href="#letters" class="pixel-btn">開始學習</a>
+            <div class="bg-anim">A B C</div>
+        </div>
+        
+        <div class="pixel-wizards-row">
+            <div class="wizard-item" style="--robe: #4B0082; --hat: #9370DB; animation-delay: 0s;">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill="var(--robe)" d="M8 14h16v18H8z"/><path fill="var(--robe)" filter="brightness(0.8)" d="M6 16h2v10H6z M24 16h2v10h-2z"/><path fill="#FFCC99" d="M12 8h8v6h-8z"/><path fill="#000" d="M14 10h2v2h-2zM18 10h2v2h-2z"/><path fill="var(--hat)" d="M10 8L16 0l6 8H10z"/><path fill="var(--hat)" filter="brightness(1.2)" d="M8 8h16v2H8z"/><path fill="#8B4513" d="M26 16h2v8h-2z"/> <path fill="#FFD700" d="M26 14h2v2h-2z"/><path fill="#8B0000" d="M4 18h4v8H4z"/> <path fill="#FFF" d="M7 19h1v6H7z"/></svg>
+            </div>
+            <div class="wizard-item" style="--robe: #8B0000; --hat: #FF4500; animation-delay: 0.2s;">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill="var(--robe)" d="M8 14h16v18H8z"/><path fill="var(--robe)" filter="brightness(0.8)" d="M6 16h2v10H6z M24 16h2v10h-2z"/><path fill="#FFCC99" d="M12 8h8v6h-8z"/><path fill="#000" d="M14 10h2v2h-2zM18 10h2v2h-2z"/><path fill="var(--hat)" d="M10 8L16 0l6 8H10z"/><path fill="var(--hat)" filter="brightness(1.2)" d="M8 8h16v2H8z"/><path fill="#8B4513" d="M26 16h2v8h-2z"/> <path fill="#FFD700" d="M26 14h2v2h-2z"/><path fill="#8B0000" d="M4 18h4v8H4z"/> <path fill="#FFF" d="M7 19h1v6H7z"/></svg>
+            </div>
+            <div class="wizard-item" style="--robe: #00008B; --hat: #1E90FF; animation-delay: 0.4s;">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill="var(--robe)" d="M8 14h16v18H8z"/><path fill="var(--robe)" filter="brightness(0.8)" d="M6 16h2v10H6z M24 16h2v10h-2z"/><path fill="#FFCC99" d="M12 8h8v6h-8z"/><path fill="#000" d="M14 10h2v2h-2zM18 10h2v2h-2z"/><path fill="var(--hat)" d="M10 8L16 0l6 8H10z"/><path fill="var(--hat)" filter="brightness(1.2)" d="M8 8h16v2H8z"/><path fill="#8B4513" d="M26 16h2v8h-2z"/> <path fill="#FFD700" d="M26 14h2v2h-2z"/><path fill="#8B0000" d="M4 18h4v8H4z"/> <path fill="#FFF" d="M7 19h1v6H7z"/></svg>
+            </div>
+            <div class="wizard-item" style="--robe: #006400; --hat: #32CD32; animation-delay: 0.6s;">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill="var(--robe)" d="M8 14h16v18H8z"/><path fill="var(--robe)" filter="brightness(0.8)" d="M6 16h2v10H6z M24 16h2v10h-2z"/><path fill="#FFCC99" d="M12 8h8v6h-8z"/><path fill="#000" d="M14 10h2v2h-2zM18 10h2v2h-2z"/><path fill="var(--hat)" d="M10 8L16 0l6 8H10z"/><path fill="var(--hat)" filter="brightness(1.2)" d="M8 8h16v2H8z"/><path fill="#8B4513" d="M26 16h2v8h-2z"/> <path fill="#FFD700" d="M26 14h2v2h-2z"/><path fill="#8B0000" d="M4 18h4v8H4z"/> <path fill="#FFF" d="M7 19h1v6H7z"/></svg>
+            </div>
+            <div class="wizard-item" style="--robe: #8B4513; --hat: #FFD700; animation-delay: 0.8s;">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill="var(--robe)" d="M8 14h16v18H8z"/><path fill="var(--robe)" filter="brightness(0.8)" d="M6 16h2v10H6z M24 16h2v10h-2z"/><path fill="#FFCC99" d="M12 8h8v6h-8z"/><path fill="#000" d="M14 10h2v2h-2zM18 10h2v2h-2z"/><path fill="var(--hat)" d="M10 8L16 0l6 8H10z"/><path fill="var(--hat)" filter="brightness(1.2)" d="M8 8h16v2H8z"/><path fill="#8B4513" d="M26 16h2v8h-2z"/> <path fill="#FFD700" d="M26 14h2v2h-2z"/><path fill="#8B0000" d="M4 18h4v8H4z"/> <path fill="#FFF" d="M7 19h1v6H7z"/></svg>
+            </div>
+        </div>
+
+        <div class="wand-container top-left-wand">
+            <div class="pixel-wand"></div>
+            <div class="magic-particles-burst"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i><i class="p5"></i></div>
+        </div>
+        <div class="wand-container bottom-right-wand">
+            <div class="pixel-wand"></div>
+            <div class="magic-particles-burst"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i><i class="p5"></i></div>
+        </div>
+    </section>
+
+    <section id="letters" class="section">
+        <h2>認識字母 (Letters)</h2>
+        <div class="magic-intro-container">
+            <p class="magic-text">你是一個新來的魔法初學者，你的第一個魔法就是必須先讀懂這些26個字母以及如何唸出來</p>
+        </div>
+        <p style="margin-top: 20px;">看著字母變身！(大寫 <-> 小寫)</p>
+        <div class="letter-grid" id="letter-container"></div>
+        <div class="video-box animate-pop-in">
+            <h3>📺 A~Z 自然發音口訣 📺</h3>
+            <div class="video-responsive-container">
+                <iframe src="https://www.youtube.com/embed/Fd5FmpfFJvU" title="口訣影片" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div class="typing-challenge-box">
+            <h3>🔮 詠唱練習 (Typing Practice)</h3>
+            <p>請輸入咒語: <span id="challenge-text" class="highlight">ABCD</span></p>
+            <div class="input-group">
+                <input type="text" id="magic-input" maxlength="4" placeholder="輸入4個字母...">
+                <button class="pixel-btn small-btn" onclick="checkMagic()">完成 (Cast)</button>
+            </div>
+            <p id="magic-feedback" class="error-msg"></p>
+        </div>
+    </section>
+
+    <section id="vocab" class="section">
+        <h2>單字卡 (Vocabulary)</h2>
+        <div class="magic-intro-container">
+            <p class="magic-text">看來你學會第一個魔法了，接下來是進階的魔法，你必須要了解這些單字的意思及詞性，學完這個你的魔法就更上一層樓了!</p>
+        </div>
+        <p style="margin-top: 20px;">點擊卡片查看詳細秘密！</p>
+        <div class="vocab-container" id="vocab-container"></div>
+
+        <div class="thunder-challenge-section">
+            <div class="thunder-header">
+                <h3>⚡ 雷之試煉 (Thunder Trial) ⚡</h3>
+                <p>選出正確的英文單字！全部答對才能獲得魔法書！</p>
+                <button class="pixel-btn thunder-start-btn" onclick="initThunderChallenge()">開始試煉 (Start)</button>
+            </div>
+            <div id="thunder-questions-container" class="hidden"></div>
+            <button id="thunder-submit-btn" class="pixel-btn hidden" onclick="checkThunderAnswers()">提交試卷 (Submit)</button>
+        </div>
+    </section>
+
+    <section id="quiz" class="section">
+        <h2>挑戰小測驗 (Quiz)</h2>
+        <div class="magic-intro-container" style="margin-bottom: 30px;">
+            <p class="magic-text">恭喜你!你已經學會兩種魔法，現在你必須通過最後試煉，成為大法師!</p>
+        </div>
+        <p>填入答案後，按下「檢查答案」按鈕！</p>
+        <div id="canvas-container"></div>
+    </section>
+
+    <div id="vocab-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-word">Apple</h2>
+            <div class="pixel-icon" id="modal-icon">🍎</div>
+            <p class="modal-chinese" id="modal-chinese">蘋果</p>
+            <div class="modal-details">
+                <p>詞性: <span id="modal-pos" class="highlight">名詞</span></p>
+                <p>分類: <span id="modal-count" class="highlight">可數</span></p>
+            </div>
+        </div>
+    </div>
+    <div id="fire-magic-modal" class="modal hidden">
+        <div class="modal-content fire-theme">
+            <h2 class="fire-text">恭喜！</h2>
+            <div class="fire-container">
+                <div class="pixel-book"></div>
+                <div class="fire-flames"></div>
+            </div>
+            <p>你已經學會第一個魔法</p>
+            <h3 class="fire-text">🔥 火之魔法 (Fire Magic) 🔥</h3>
+            <button class="pixel-btn fire-btn" onclick="closeFireModal()">接收魔法 (Receive)</button>
+        </div>
+    </div>
+    <div id="thunder-magic-modal" class="modal hidden">
+        <div class="modal-content thunder-theme">
+            <h2 class="thunder-text">試煉通過！</h2>
+            <div class="thunder-container">
+                <div class="pixel-book thunder-book-icon"></div>
+                <div class="thunder-bolts"></div>
+            </div>
+            <p>恭喜你已經學會第二個魔法</p>
+            <h3 class="thunder-text">⚡ 雷之魔法 (Thunder Magic) ⚡</h3>
+            <button class="pixel-btn thunder-btn" onclick="closeThunderModal()">接收魔法 (Receive)</button>
+        </div>
+    </div>
+    <div id="retry-modal" class="modal hidden">
+        <div class="modal-content retry-theme">
+            <h2 class="retry-text">哎呀...</h2>
+            <div class="sad-face-container">
+                <div class="pixel-sad-face"></div>
+                <div class="tears"></div>
+            </div>
+            <p>沒關係，再嘗試一遍！</p>
+            <p id="retry-score-text"></p>
+            <button class="pixel-btn retry-btn" onclick="closeRetryModal()">返回 (Return)</button>
+        </div>
+    </div>
+    <div id="final-fusion-modal" class="modal hidden">
+        <div class="modal-content fusion-theme">
+            <h2 class="fusion-text">終極試煉通過！</h2>
+            <div class="fusion-container">
+                <div class="pixel-book fusion-book"></div>
+                <div class="fire-flames"></div>
+                <div class="thunder-bolts"></div>
+            </div>
+            <p>恭喜你通過最後試煉</p>
+            <p>你已經融會貫通你所有的魔法了</p>
+            <button class="pixel-btn fusion-btn" onclick="closeFinalFusionModal()">返回 (Return)</button>
+        </div>
+    </div>
+
+<div id="collection-modal" class="modal hidden">
+        <div class="modal-content collection-theme">
+            <span class="close-btn" onclick="closeCollectionModal()">&times;</span>
+            <h2>魔法成就</h2>
+            <p>收集所有魔法書，成為大法師！</p>
+            
+            <div class="collection-grid">
+                <div class="collection-item" id="col-fire">
+                    <div class="collection-book-container">
+                        <div class="pixel-book fire-book locked"></div>
+                    </div>
+                    <p>火之魔法</p>
+                </div>
+                
+                <div class="collection-item" id="col-thunder">
+                    <div class="collection-book-container">
+                        <div class="pixel-book thunder-book locked"></div>
+                    </div>
+                    <p>雷之魔法</p>
+                </div>
+                
+                <div class="collection-item" id="col-fusion">
+                    <div class="collection-book-container">
+                        <div class="pixel-book fusion-book locked"></div>
+                    </div>
+                    <p>融合魔法</p>
+                </div>
+            </div>
+            
+            <button class="pixel-btn" style="margin-top: 20px;" onclick="closeCollectionModal()">返回 (Return)</button>
+        </div>
+    </div>
+   <section id="final-battle" class="section battle-section">
+        <h2>最終決戰 (Final Battle)</h2>
+        <div class="magic-intro-container">
+           <p class="magic-text">邪惡巫師擋住了去路！使用你收集的魔法書擊敗他！<br>操控: A、D左右移動, 空白鍵跳躍</p>
+        </div>
+        
+       <div class="spell-controls-container" style="margin-bottom: 20px;">
+            <button id="spell-btn-fire" class="pixel-btn spell-btn fire">
+                <div class="spell-icon">🔥</div> 火焰 (-35)
+                <div class="cooldown-overlay"></div>
+            </button>
+            <button id="spell-btn-thunder" class="pixel-btn spell-btn thunder">
+                <div class="spell-icon">⚡</div> 閃電 (-40)
+                <div class="cooldown-overlay"></div>
+            </button>
+            <button id="spell-btn-fusion" class="pixel-btn spell-btn fusion">
+                <div class="spell-icon">✨</div> 融合 (-50)
+                <div class="cooldown-overlay"></div>
+            </button>
+        </div>
+
+        <div id="battle-canvas-container" style="position: relative;">
+            <div id="battle-start-screen" class="battle-overlay">
+                <h3 class="pixel-text" style="color: #FFD700; margin-bottom: 20px;">FINAL BATTLE</h3>
+                <p style="color: #FFF; margin-bottom: 30px; font-size: 14px;">準備好迎戰邪惡巫師了嗎？</p>
+                <button id="btn-start-game" class="pixel-btn">開始戰鬥 (START)</button>
+            </div>
+        </div>
+
+       <div id="battle-end-controls" class="hidden" style="margin-top: 20px;">
+            <p id="battle-end-message" style="margin-bottom: 20px; font-size: 20px;"></p>
+            <button id="btn-battle-return" class="pixel-btn">返回 (Return)</button>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+    <script src="sketch.js"></script>
+    <script src="battle.js"></script>
+</body>
+</html>
+
